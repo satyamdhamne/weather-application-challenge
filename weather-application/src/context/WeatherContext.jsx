@@ -52,8 +52,8 @@ export const WeatherProvider = ({ children }) => {
     
     try {
       // OpenWeatherMap API configuration
-      const API_KEY = 'YOUR_API_KEY_HERE'; // You need to get this from openweathermap.org
-      const API_URL = `https://api.openweathermap.org/data/2.5/weather?q=${encodeURIComponent(city)}&appid=${API_KEY}&units=metric`;
+      const API_KEY = '9cb3d4426c1db41edfc1761602ab3af6';
+      const API_URL = `https://api.openweathermap.org/data/2.5/weather?q=${encodeURIComponent(city)}&APPID=${API_KEY}&units=metric`;
       
       const response = await fetch(API_URL);
       
